@@ -1,0 +1,18 @@
+
+.background {
+background-color: black;
+}
+.taggar {
+	border: 2px solid yellow;
+	text-decoration: none;
+	color: white;
+    margin: 5px;
+    padding: 5px;
+}
+.navigation{
+	display: inline-block;
+	max-width: 33%;
+	min-width: 32%;
+	
+}
+
